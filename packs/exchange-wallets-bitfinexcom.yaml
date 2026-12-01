@@ -200,10 +200,10 @@ tags:
   currency: REEF
   label: bitfinex Reef hot wallet
 - address: 'rLW9gnQo7BQhU6igk5keqYnH3TVrCxGRzm'
-  currency: Ripple
+  currency: XRP
   label: bitfinex Ripple XRP hot wallet
 - address: 'rE3hWEGquaixF2XwirNbA1ds4m55LxNZPk'
-  currency: Ripple
+  currency: XRP
   label: bitfinex Ripple XRP cold wallet
 - address: '96kuAN8CTwSVmpBNyRaq6NuyxJ7aWwx7PSY7cwoANwHK'
   currency: SRM

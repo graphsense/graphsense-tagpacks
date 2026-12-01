@@ -22,7 +22,7 @@ jobs:
 
       - name: Validate tagpacks
         run: |
-          uvx --python ${{ matrix.python-version }} --from git+https://github.com/graphsense/graphsense-lib@develop[tagpacks] graphsense-cli tagpack-tool tagpack validate packs
+          uvx --python ${{ matrix.python-version }} --from git+https://github.com/graphsense/graphsense-lib@develop[tagpacks] graphsense-cli tagpack-tool tagpack validate --network-names error packs
 
       - name: Validate Actors
         run: |

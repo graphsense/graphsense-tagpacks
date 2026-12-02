@@ -61929,4 +61929,64 @@ actors:
     - block.xyz
     notes:
     - Payment app of Block, Inc. (formerly Square, Inc.); customers buy, sell, send and receive bitcoin.
+    - 'sub_service_of blockinc: Cash App is a brand of Block, Inc. (cash.app: "Cash App, a Block, Inc. brand"); Block''s proof of reserves (block.xyz/proof-of-reserves) lists the bitcoin held for Cash App customers'
+    sub_service_of: blockinc
+    active: true
+- id: blockinc
+  label: Block, Inc.
+  jurisdictions:
+  - US
+  categories:
+  - organization
+  - payment_processor
+  uri: block.xyz
+  context:
+    refs:
+    - block.xyz
+    - block.xyz/proof-of-reserves
+    notes:
+    - Parent company of Cash App (actor cashapp) and Square; formerly Square, Inc. Its proof of reserves (block.xyz/proof-of-reserves) lists bitcoin held for Cash App customers and bitcoin held as corporate treasury.
+    legal_name: Block, Inc.
+    active: true
+- id: liquidfederation
+  label: Liquid Federation
+  jurisdictions: []
+  categories:
+  - defi_bridge
+  uri: liquid.net
+  context:
+    refs:
+    - liquid.net
+    - docs.liquid.net/docs/technical-overview
+    notes:
+    - The members of the Liquid Network, a Bitcoin sidechain. Functionaries that members operate hold the pegged-in bitcoin in a multisignature wallet (peg-in and reserve addresses). Blockstream is the technology provider. Not the exchange Liquid (actor liquid).
+    twitter_handle: Liquid_BTC
+    active: true
+- id: sbtc
+  label: sBTC
+  jurisdictions: []
+  categories:
+  - defi_bridge
+  uri: sbtc.tech
+  context:
+    refs:
+    - stacks.co/sbtc
+    - docs.stacks.co/learn/sbtc
+    notes:
+    - Bitcoin-backed asset on the Stacks network. The sBTC signers hold the pegged bitcoin in one multisignature Taproot wallet. Deposits go to per-deposit Taproot addresses, which the signers sweep into that wallet.
+    active: true
+- id: twentyonecapital
+  label: Twenty One Capital
+  jurisdictions:
+  - US
+  categories:
+  - organization
+  uri: twentyonecapital.com
+  context:
+    refs:
+    - twentyonecapital.com
+    - twentyonecapital.com/reserves.html
+    notes:
+    - 'Bitcoin treasury company (NYSE: XXI). It discloses a list of its bitcoin addresses (twentyonecapital.com/reserves.html) and says that this list is not an audit of its total holdings. Not 21 Inc. (actor 21inc).'
+    legal_name: Twenty One Capital, Inc.
     active: true

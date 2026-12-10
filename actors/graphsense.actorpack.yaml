@@ -62005,6 +62005,8 @@ actors:
   - gambling
   uri: 1win.com
   context:
+    coingecko_ids:
+    - 1win-token
     active: true
 - id: bcgame
   label: BC.Game

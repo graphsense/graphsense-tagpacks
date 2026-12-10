@@ -57156,7 +57156,8 @@ actors:
 - id: duelbits
   label: Duelbits
   jurisdictions: []
-  categories: []
+  categories:
+  - gambling
   uri: https://duelbits.com/
   context: {}
 - id: klaycity
@@ -57784,8 +57785,10 @@ actors:
   context: {}
 - id: roobet
   label: Roobet
-  jurisdictions: []
-  categories: []
+  jurisdictions:
+  - CW
+  categories:
+  - gambling
   uri: https://roobet.com/
   context:
     twitter_handle: Roobet
@@ -58130,10 +58133,14 @@ actors:
   context: {}
 - id: stakecom
   label: Stake.Com
-  jurisdictions: []
-  categories: []
+  jurisdictions:
+  - CW
+  categories:
+  - gambling
   uri: https://stake.com/
-  context: {}
+  context:
+    twitter_handle: stake
+    legal_name: Medium Rare N.V.
 - id: airswap
   label: Airswap
   jurisdictions: []
@@ -61351,12 +61358,13 @@ actors:
   - prime_trust
 - id: gamdom
   label: Gamdom
+  jurisdictions:
+  - KM
   context:
-    notes:
-    - This is a dummy datapoint like all .dummy uris
+    twitter_handle: Gamdom
   categories:
-  - exchange
-  uri: gamdom.dummy
+  - gambling
+  uri: gamdom.com
 - id: freewallet
   label: Freewallet
   context:
@@ -61989,4 +61997,76 @@ actors:
     notes:
     - 'Bitcoin treasury company (NYSE: XXI). It discloses a list of its bitcoin addresses (twentyonecapital.com/reserves.html) and says that this list is not an audit of its total holdings. Not 21 Inc. (actor 21inc).'
     legal_name: Twenty One Capital, Inc.
+    active: true
+- id: '1win'
+  label: '1win'
+  jurisdictions: []
+  categories:
+  - gambling
+  uri: 1win.com
+  context:
+    coingecko_ids:
+    - 1win-token
+    active: true
+- id: bcgame
+  label: BC.Game
+  jurisdictions: []
+  categories:
+  - gambling
+  uri: bc.game
+  context:
+    active: true
+- id: thrill
+  label: Thrill
+  jurisdictions:
+  - KM
+  categories:
+  - gambling
+  uri: thrill.com
+  context:
+    twitter_handle: Thrill_com
+    active: true
+- id: winna
+  label: Winna
+  jurisdictions: []
+  categories:
+  - gambling
+  uri: winna.com
+  context:
+    active: true
+- id: razed
+  label: Razed
+  jurisdictions: []
+  categories:
+  - gambling
+  uri: razed.com
+  context:
+    active: true
+- id: stakeus
+  label: Stake.us
+  jurisdictions: []
+  categories:
+  - gambling
+  uri: stake.us
+  context:
+    notes:
+    - US sweepstakes casino of the Stake brand; not Stake.com (actor stakecom).
+    active: true
+- id: duel
+  label: Duel
+  jurisdictions: []
+  categories:
+  - gambling
+  uri: duel.com
+  context:
+    notes:
+    - Crypto casino at duel.com; not Duelbits (actor duelbits).
+    active: true
+- id: '500casino'
+  label: 500 Casino
+  jurisdictions: []
+  categories:
+  - gambling
+  uri: 500.casino
+  context:
     active: true

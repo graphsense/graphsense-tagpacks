@@ -62060,3 +62060,11 @@ actors:
     notes:
     - Crypto casino at duel.com; not Duelbits (actor duelbits).
     active: true
+- id: '500casino'
+  label: 500 Casino
+  jurisdictions: []
+  categories:
+  - gambling
+  uri: 500.casino
+  context:
+    active: true

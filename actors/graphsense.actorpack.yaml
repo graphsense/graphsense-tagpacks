@@ -3,7 +3,7 @@
 title: Graphsense Actors
 creator: Graphsense Core Team
 description: A curated list of cryptocurrency actors.
-lastmod: '2026-10-14'
+lastmod: '2026-12-15'
 actors:
 - id: '01'
   label: '01'
@@ -40900,6 +40900,16 @@ actors:
     coingecko_trust_score: 3
     coingecko_trust_score_rank: 787
     coingecko_has_trading_incentive: false
+- id: readovka
+  label: Readovka
+  jurisdictions:
+  - RU
+  categories:
+  - organization
+  uri: readovka.news
+  context:
+    refs:
+    - t.me/readovkanews
 - id: realprotocol
   label: Real Protocol
   jurisdictions: []

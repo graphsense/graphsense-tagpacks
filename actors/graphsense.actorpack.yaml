@@ -3,7 +3,7 @@
 title: Graphsense Actors
 creator: Graphsense Core Team
 description: A curated list of cryptocurrency actors.
-lastmod: '2026-12-15'
+lastmod: '2026-12-21'
 actors:
 - id: '01'
   label: '01'
@@ -10227,6 +10227,25 @@ actors:
     refs:
     - www.theasianbanker.com/publication/virtual-currency-services
     active: false
+- id: buycoin
+  label: Buycoin
+  jurisdictions:
+  - CA
+  categories:
+  - exchange
+  uri: buycoin.online
+  context:
+    nested_in:
+    - whitebit
+    refs:
+    - t.me/Buycoin_online
+    legal_name: Evernorth Fintech Inc.
+    active: true
+    twitter_handle: Buycoinonline
+    year_established: 2022
+    notes:
+    - 'Operator, year and jurisdiction as stated on buycoin.online: Evernorth Fintech Inc., a Money Services Business registered with FINTRAC (Canada) (checked 2026-12-21)'
+    - 'nested_in whitebit: On-chain: a Buycoin BTC deposit address is swept into a WhiteBIT hot wallet, in one transaction with 61 other inputs (checked 2026-12-21)'
 - id: buyucoin
   label: BuyUcoin
   jurisdictions: []

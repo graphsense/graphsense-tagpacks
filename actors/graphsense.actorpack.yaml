@@ -10408,6 +10408,8 @@ actors:
   - exchange
   uri: bydfi.com
   context:
+    nested_in:
+    - binance
     coingecko_ids:
     - bydfi
     refs:
@@ -10418,6 +10420,8 @@ actors:
     coingecko_trust_score: 7
     coingecko_trust_score_rank: 67
     coingecko_has_trading_incentive: false
+    notes:
+    - 'nested_in binance: On-chain: the TRX address TNXoiAJ3dct8Fjg4M9fkLFh9S2v9TXc32G, which a data provider labels BYDFi, is a Binance wallet according to Binance''s published reserve wallet list (www.binance.com/en/proof-of-reserves) and three further sources (checked 2026-12-21)'
 - id: byllscom
   uri: bylls.com
   categories:

@@ -3,7 +3,7 @@
 title: Graphsense Actors
 creator: Graphsense Core Team
 description: A curated list of cryptocurrency actors.
-lastmod: '2026-12-21'
+lastmod: '2026-12-23'
 actors:
 - id: '01'
   label: '01'
@@ -5728,38 +5728,60 @@ actors:
     - crunchbase says SG, cg/cer.live EE
 - id: biconomy
   aliases:
-  - biconomyexchange
+  - biconomyio
   label: Biconomy/Hyphen
   jurisdictions:
   - SG
+  categories:
+  - organization
+  - defi_bridge
+  uri: www.biconomy.io
+  context:
+    defilama_ids:
+    - biconomy
+    - hyphen
+    refs:
+    - www.crunchbase.com/organization/biconomy
+    - api.llama.fi/protocol/hyphen
+    notes:
+    - not the exchange Biconomy.com, see biconomycom
+    images:
+    - icons.llama.fi/biconomy.png
+    legal_name: Biconomy Labs
+    active: true
+    twitter_handle: biconomy
+    description: Biconomy provides infrastructure for smart accounts, gas sponsorship (paymasters, bundlers) and cross-chain transactions. Hyphen was its bridge, BICO is its token.
+    aliases:
+    - biconomyio
+- id: biconomycom
+  aliases:
+  - biconomyexchange
+  - biconomy_exchange
+  - biconomy-cex
+  label: Biconomy.com
+  jurisdictions:
   - CA
   - VG
   categories:
   - organization
   - exchange
-  - defi_bridge
-  uri: www.biconomy.io
+  uri: www.biconomy.com
   context:
-    uris:
-    - www.biconomy.com
     coingecko_ids:
     - biconomy
     defilama_ids:
-    - biconomy
-    - hyphen
+    - biconomy-cex
     refs:
     - api.coingecko.com/api/v3/exchanges/biconomy
-    - www.crunchbase.com/organization/biconomy
-    - api.llama.fi/protocol/hyphen
+    - api.llama.fi/protocol/biconomy.com
     notes:
     - 'cryptostats and cryptowisser: canada'
+    - not the infrastructure company Biconomy (biconomy.io, token BICO, bridge Hyphen), see biconomy
     images:
     - assets.coingecko.com/markets/images/633/small/biconomy-cex.png?1642930152
-    - icons.llama.fi/biconomy.png
     - coin-images.coingecko.com/markets/images/633/small/logo_B._200x200.png?1723787144
-    legal_name: Biconomy Labs
     active: true
-    twitter_handle: biconomy
+    twitter_handle: BiconomyCom
     year_established: 2019
     coingecko_trust_score: 7
     coingecko_trust_score_rank: 53
@@ -5767,6 +5789,8 @@ actors:
     coingecko_has_trading_incentive: false
     aliases:
     - biconomyexchange
+    - biconomy_exchange
+    - biconomy-cex
 - id: bidesk
   label: Bidesk
   jurisdictions:

@@ -5727,6 +5727,8 @@ actors:
     notes:
     - crunchbase says SG, cg/cer.live EE
 - id: biconomy
+  aliases:
+  - biconomyio
   label: Biconomy/Hyphen
   jurisdictions:
   - SG
@@ -5749,6 +5751,8 @@ actors:
     active: true
     twitter_handle: biconomy
     description: Biconomy provides infrastructure for smart accounts, gas sponsorship (paymasters, bundlers) and cross-chain transactions. Hyphen was its bridge, BICO is its token.
+    aliases:
+    - biconomyio
 - id: biconomycom
   aliases:
   - biconomyexchange

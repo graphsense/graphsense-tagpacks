@@ -271,7 +271,7 @@ tags:
   label: Biconomy token (BIT)
   concepts:
   - exchange
-  actor: biconomy
+  actor: biconomycom
 - address: '0xfbcfcf87f2659ad2e18c4b907198b4a20e78babb'
   label: BidaCoin (BIDA)
   concepts:
